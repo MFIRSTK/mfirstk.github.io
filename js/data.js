@@ -81,7 +81,7 @@ window.PORTFOLIO = {
   "contact": {
     "phone": "0991151134",
     "email": "gam03401gg@gmail.com",
-    "fb": "Pakron Siriyotha"
+    "fb": "----"
   },
   "acts": [
     {
